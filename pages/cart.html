@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Online Noel Pazarı | Ana Sayfa</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">
+          ✦
+        </div>
+
+        <div class="logo-text">
+          <span>Galata</span>
+          <span>Yılbaşı Pazarı</span>
+        </div>
+      </a>
+
+      <!-- Navbar -->
+      <nav class="navbar" id="navbar">
+        <ul class="nav-list">
+          <li>
+            <li class="nav-item dropdown">
+              <a href="#" class="nav-link dropdown-toggle">
+                Online Alışveriş
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="products.html?category=christmas-decorations">Yılbaşı Süsleri</a>
+                </li>
+                <li>
+                  <a href="products.html?category=handcraft">El Sanatları</a>
+                </li>
+                <li>
+                  <a href="products.html?category=clothing-and-accessories">Giysi ve Aksesuar</a>
+                </li>
+                <li>
+                  <a href="products.html?category=toys">Oyuncaklar</a>
+                </li>
+              </ul>
+            </li>
+          </li>
+          <li>
+            <a href="faq.html" class="nav-link">SSS</a>
+          </li>
+          <li>
+            <a href="contact.html" class="nav-link">Bize Ulaşın</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="header-actions">
+
+        <a href="#" aria-label="Giriş yap">
+          <span class="login-icon"><i class="fa-solid fa-user"></i></span>
+          <span>Giriş</span>
+        </a>
+
+        <a href="#" class="cart-link" id="cartOpen" aria-label="Sepet">
+          <span class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </span>
+          <span class="cart-count" id="navbarCartCount">0</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç veya kapat">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+
+  <main>
+    <section class="cart-page-section">
+      <div class="cart-page-container">
+
+        <div class="cart-page-left">
+            <h1 class="cart-page-title">Alışveriş Sepetim</h1>
+
+            <div class="cart-page-items" id="cartPageItems">
+            <!-- Sepet ürünleri JS ile gelecek -->
+            </div>
+
+            <div class="cart-page-extra">
+                <div class="cart-page-extra-block">
+                    <button type="button" class="cart-page-extra-item" id="promoToggle">
+                    <i class="fa-solid fa-tag"></i>
+                    <span>Bir promosyon kodu girin</span>
+                    </button>
+
+                    <div class="cart-page-promo-form hidden" id="promoForm">
+                    <input type="text" placeholder="Ör. İNDİRİM50">
+                    <button type="button">Uygula</button>
+                    </div>
+                </div>
+
+                <div class="cart-page-extra-block">
+                    <button type="button" class="cart-page-extra-item" id="noteToggle">
+                    <i class="fa-regular fa-file-lines"></i>
+                    <span>Bir not ekle</span>
+                    </button>
+
+                    <div class="cart-page-note-form hidden" id="noteForm">
+                    <textarea placeholder="Ör. Kapıya bırakın"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <aside class="cart-page-summary">
+          <h2>Sipariş Özeti</h2>
+
+          <div class="cart-summary-line"></div>
+
+          <div class="cart-summary-row">
+            <span>Ara Toplam</span>
+            <span id="cartPageSubtotal">₺0,00</span>
+          </div>
+
+          <div class="cart-summary-row">
+            <span>Kargo</span>
+            <span>--</span>
+          </div>
+
+          <a href="#" class="cart-location-link">
+            İstanbul, Türkiye
+          </a>
+
+          <div class="cart-summary-line"></div>
+
+          <div class="cart-summary-row cart-summary-total">
+            <span>Toplam</span>
+            <span id="cartPageTotal">₺0,00</span>
+          </div>
+
+          <a href="checkout.html" class="cart-page-checkout-btn">
+            Ödemeye Geç
+          </a>
+
+          <p class="cart-page-secure">
+            <i class="fa-solid fa-lock"></i>
+            Güvenli Ödeme
+          </p>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+
+      <!-- Footer Logo -->
+      <div class="footer-logo-area">
+        <a href="index.html" class="footer-logo">
+          <span class="footer-logo-icon">✦</span>
+
+          <span class="footer-logo-text">
+            <span>Galata</span>
+            <span>Yılbaşı Pazarı</span>
+          </span>
+        </a>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- Footer Columns -->
+      <div class="footer-grid">
+
+        <div class="footer-column">
+          <h3 class="footer-title">İletişim</h3>
+
+          <ul class="footer-list">
+            <li>Adres: Büyükdere Cad. No:263</li>
+            <li>Sarıyer, İstanbul 34398</li>
+            <li>Telefon: +90 212 234 56 78</li>
+            <li>E-posta: bilgi@sitem.com</li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Alışveriş</h3>
+
+          <ul class="footer-list">
+            <li><a href="pages/products.html?category=all">Tüm Ürünler</a></li>
+            <li><a href="pages/products.html?category=christmas-decorations">Yılbaşı Süsleri</a></li>
+            <li><a href="pages/products.html?category=handcraft">El Sanatları</a></li>
+            <li><a href="pages/products.html?category=clothing-and-accessories">Giysi ve Aksesuar</a></li>
+            <li><a href="pages/products.html">Çocuk Ürünleri</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Politika</h3>
+
+          <ul class="footer-list">
+            <li><a href="#">Gönderim ve İadeler</a></li>
+            <li><a href="#">Mağaza Politikası</a></li>
+            <li><a href="#">Ödeme Yöntemleri</a></li>
+            <li><a href="#">Çerez Politikası</a></li>
+            <li><a href="pages/faq.html">SSS</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Sosyal Medya</h3>
+
+          <ul class="footer-list">
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Pinterest</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>
+          © 2026, Galata Yılbaşı Pazarı. Tüm hakları saklıdır.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= CHAT WIDGET ================= -->
+  <div class="chat-widget">
+
+    <!-- Chat Box -->
+    <div class="chat-box" id="chatBox">
+
+      <!-- Chat Header -->
+      <div class="chat-box-header">
+        <div class="chat-box-header-left">
+          <h3 class="chat-title">Sohbet Edelim!</h3>
+
+          <div class="chat-status-row">
+            <span class="chat-status"></span>
+            <p class="chat-subtitle">En kısa sürede cevap vereceğiz</p>
+          </div>
+        </div>
+
+        <button class="chat-close-btn" id="chatClose" aria-label="Sohbeti kapat">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Chat Body -->
+      <div class="chat-box-body"></div>
+
+      <!-- Chat Input -->
+      <div class="chat-box-input">
+        <input type="text" placeholder="Mesajınızı yazın..." />
+
+        <div class="chat-input-icons">
+          <i class="fa-regular fa-face-smile"></i>
+          <i class="fa-solid fa-paperclip"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat Button -->
+    <button class="chat-btn" id="chatBtn">
+      <i class="fa-solid fa-comment"></i>
+      Sohbet!
+    </button>
+  </div>
+
+  <!-- Sepet Overlay (karartma) -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- Sepet Paneli -->
+  <div class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+          <h2>Sepet 
+            <span class="cart-count" id="cartCount">(0 öğe)</span>
+          </h2>
+          <i class="fa-solid fa-x" id="cartClose"></i>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+          <!-- ürünler JS ile buraya gelecek -->
+      </div>
+
+      <div class="cart-footer">
+        <hr>
+          <div class="cart-promo">
+              <i class="fa-solid fa-tag"></i>
+              <span class="cart-promo-code">Bir promosyon kodu girin</span>
+
+              <div class="cart-promo-input hidden">
+                <input type="text" placeholder="Örn: İNDİRİM50">
+                <button>Uygula</button>
+              </div>
+          </div>
+          <hr>
+          <div class="cart-total">
+              <span>Tahmini toplam</span>
+              <span id="cartTotal">₺0,00</span>
+          </div>
+          <a href="checkout.html" class="cart-checkout">Ödeme</a>
+          <a href="cart.html" class="cart-view">Sepeti Görüntüle</a>
+      </div>
+  </div>
+
+  <!-- JS Files -->
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/cart-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Online Noel Pazarı | Ana Sayfa</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">
+          ✦
+        </div>
+
+        <div class="logo-text">
+          <span>Galata</span>
+          <span>Yılbaşı Pazarı</span>
+        </div>
+      </a>
+
+      <!-- Navbar -->
+      <nav class="navbar" id="navbar">
+        <ul class="nav-list">
+          <li>
+            <li class="nav-item dropdown">
+              <a href="#" class="nav-link dropdown-toggle">
+                Online Alışveriş
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="products.html?category=christmas-decorations">Yılbaşı Süsleri</a>
+                </li>
+                <li>
+                  <a href="products.html?category=handcraft">El Sanatları</a>
+                </li>
+                <li>
+                  <a href="products.html?category=clothing-and-accessories">Giysi ve Aksesuar</a>
+                </li>
+                <li>
+                  <a href="products.html?category=toys">Oyuncaklar</a>
+                </li>
+              </ul>
+            </li>
+          </li>
+          <li>
+            <a href="faq.html" class="nav-link">SSS</a>
+          </li>
+          <li>
+            <a href="contact.html" class="nav-link">Bize Ulaşın</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="header-actions">
+
+        <a href="#" aria-label="Giriş yap">
+          <span class="login-icon"><i class="fa-solid fa-user"></i></span>
+          <span>Giriş</span>
+        </a>
+
+        <a href="#" class="cart-link" id="cartOpen" aria-label="Sepet">
+          <span class="cart-icon">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </span>
+          <span class="cart-count" id="navbarCartCount">0</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç veya kapat">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="faq-page-hero">
+      <h1 class="faq-page-main-title">SSS</h1>
+    </section>
+
+    <section class="faq-section">
+      <div class="faq-container">
+
+        <!-- Üst Başlık ve Arama Alanı -->
+        <div class="faq-top">
+          <h2 class="faq-title">Sıkça Sorulan Sorular</h2>
+
+          <form class="faq-search">
+            <input 
+              type="text" 
+              placeholder="Ne arıyorsunuz?" 
+              class="faq-search-input"
+            />
+            <button type="submit" class="faq-search-btn" aria-label="Ara">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Sekmeler -->
+        <div class="faq-tabs">
+          <button class="faq-tab active" type="button" data-tab="general">
+            Genel
+          </button>
+
+          <button class="faq-tab" type="button" data-tab="setup">
+            SSS'lerin Kurulumu
+          </button>
+        </div>
+
+        <!-- ================= GENEL SEKME İÇERİĞİ ================= -->
+        <div class="faq-list faq-panel active" id="general">
+
+          <!-- FAQ Item 1 -->
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>SSS bölümü nedir?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                SSS bölümü, işletmenizle ilgili "Hangi bölgelere gönderim yapıyorsunuz?",
+                "Çalışma saatleriniz nedir?" veya "Hizmetlerinizde nasıl yer ayırtabilirim?"
+                gibi sıkça sorulan soruları hızlı bir şekilde yanıtlamak için kullanılabilir.
+              </p>
+
+              <div class="faq-share">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Bağlantıyı kopyala">
+                  <i class="fa-solid fa-link"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ Item 2 -->
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>SSS'ler neden önemlidir?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                SSS'ler sitenizi ziyaret eden kişilerin işletmeniz ile ilgili sık sorulan
+                sorulara hızlıca yanıt bulmalarını sağlamak ve sitede daha iyi bir gezinme
+                deneyimi yaratmak için ideal bir yoldur.
+              </p>
+
+              <div class="faq-share">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Bağlantıyı kopyala">
+                  <i class="fa-solid fa-link"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ Item 3 -->
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>SSS'lerimi nereye ekleyebilirim?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                SSS'ler sitenizdeki herhangi bir sayfaya veya üyelerin her an her yerden
+                erişebilecekleri Wix mobil uygulamanıza eklenebilir.
+              </p>
+
+              <div class="faq-share">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Bağlantıyı kopyala">
+                  <i class="fa-solid fa-link"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- ================= SSS'LERİN KURULUMU SEKME İÇERİĞİ ================= -->
+        <div class="faq-list faq-panel" id="setup">
+
+          <!-- FAQ Item 1 -->
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Nasıl yeni bir soru ve cevap ekleyebilirim?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Yeni bir SSS eklemek için şu adımları takip edin:
+              </p>
+
+              <p>
+                1. Sitenizin kontrol panelinden veya Editör'den SSS'leri Yönetme bölümüne gelin<br>
+                2. Yeni bir soru ve cevap ekleyin<br>
+                3. SSS'nizi bir kategoriye atayın<br>
+                4. Kaydedin ve yayınlayın.
+              </p>
+
+              <p>
+                Dilediğiniz zaman geri gelip SSS'lerinizi düzenleyebilirsiniz.
+              </p>
+
+              <div class="faq-share">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Bağlantıyı kopyala">
+                  <i class="fa-solid fa-link"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ Item 2 -->
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Bir SSS'ye görüntü, video veya GIF ekleyebilir miyim?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Evet. Medya eklemek için şu adımları takip edin:
+              </p>
+
+              <p>
+                1. Sitenizin kontrol panelinden veya Editör'den SSS'leri Yönetme bölümüne gelin<br>
+                2. Yeni bir SSS oluşturun veya mevcut birini düzenleyin<br>
+                3. Cevap metin kutusundan video, görüntü veya GIF simgesine tıklayın<br>
+                4. Kütüphanenizden medya ekleyin ve kaydedin.
+              </p>
+
+              <div class="faq-share">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Bağlantıyı kopyala">
+                  <i class="fa-solid fa-link"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FAQ Item 3 -->
+          <article class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Sıkça Sorulan Sorular başlığını nasıl düzenlerim veya kaldırırım?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="faq-answer">
+              <p>
+                Editör'deki SSS Ayarlar sekmesinden başlığı düzenleyebilirsiniz.
+                Mobil uygulamanızdaki bir başlığı kaldırmak için Wix Owner uygulamanızdaki
+                Site ve Uygulama sekmesine gidin.
+              </p>
+
+              <div class="faq-share">
+                <a href="#" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="#" aria-label="X">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+                <a href="#" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="#" aria-label="Bağlantıyı kopyala">
+                  <i class="fa-solid fa-link"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+
+      <!-- Footer Logo -->
+      <div class="footer-logo-area">
+        <a href="index.html" class="footer-logo">
+          <span class="footer-logo-icon">✦</span>
+
+          <span class="footer-logo-text">
+            <span>Galata</span>
+            <span>Yılbaşı Pazarı</span>
+          </span>
+        </a>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- Footer Columns -->
+      <div class="footer-grid">
+
+        <div class="footer-column">
+          <h3 class="footer-title">İletişim</h3>
+
+          <ul class="footer-list">
+            <li>Adres: Büyükdere Cad. No:263</li>
+            <li>Sarıyer, İstanbul 34398</li>
+            <li>Telefon: +90 212 234 56 78</li>
+            <li>E-posta: bilgi@sitem.com</li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Alışveriş</h3>
+
+          <ul class="footer-list">
+            <li><a href="pages/products.html?category=all">Tüm Ürünler</a></li>
+            <li><a href="pages/products.html?category=christmas-decorations">Yılbaşı Süsleri</a></li>
+            <li><a href="pages/products.html?category=handcraft">El Sanatları</a></li>
+            <li><a href="pages/products.html?category=clothing-and-accessories">Giysi ve Aksesuar</a></li>
+            <li><a href="pages/products.html">Çocuk Ürünleri</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Politika</h3>
+
+          <ul class="footer-list">
+            <li><a href="#">Gönderim ve İadeler</a></li>
+            <li><a href="#">Mağaza Politikası</a></li>
+            <li><a href="#">Ödeme Yöntemleri</a></li>
+            <li><a href="#">Çerez Politikası</a></li>
+            <li><a href="pages/faq.html">SSS</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Sosyal Medya</h3>
+
+          <ul class="footer-list">
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Pinterest</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>
+          © 2026, Galata Yılbaşı Pazarı. Tüm hakları saklıdır.
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= CHAT WIDGET ================= -->
+  <div class="chat-widget">
+
+    <!-- Chat Box -->
+    <div class="chat-box" id="chatBox">
+
+      <!-- Chat Header -->
+      <div class="chat-box-header">
+        <div class="chat-box-header-left">
+          <h3 class="chat-title">Sohbet Edelim!</h3>
+
+          <div class="chat-status-row">
+            <span class="chat-status"></span>
+            <p class="chat-subtitle">En kısa sürede cevap vereceğiz</p>
+          </div>
+        </div>
+
+        <button class="chat-close-btn" id="chatClose" aria-label="Sohbeti kapat">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Chat Body -->
+      <div class="chat-box-body"></div>
+
+      <!-- Chat Input -->
+      <div class="chat-box-input">
+        <input type="text" placeholder="Mesajınızı yazın..." />
+
+        <div class="chat-input-icons">
+          <i class="fa-regular fa-face-smile"></i>
+          <i class="fa-solid fa-paperclip"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat Button -->
+    <button class="chat-btn" id="chatBtn">
+      <i class="fa-solid fa-comment"></i>
+      Sohbet!
+    </button>
+  </div>
+
+  <!-- Sepet Overlay (karartma) -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- Sepet Paneli -->
+  <div class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+          <h2>Sepet 
+            <span class="cart-count" id="cartCount">(0 öğe)</span>
+          </h2>
+          <i class="fa-solid fa-x" id="cartClose"></i>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+          <!-- ürünler JS ile buraya gelecek -->
+      </div>
+
+      <div class="cart-footer">
+        <hr>
+          <div class="cart-promo">
+              <i class="fa-solid fa-tag"></i>
+              <span class="cart-promo-code">Bir promosyon kodu girin</span>
+
+              <div class="cart-promo-input hidden">
+                <input type="text" placeholder="Örn: İNDİRİM50">
+                <button>Uygula</button>
+              </div>
+          </div>
+          <hr>
+          <div class="cart-total">
+              <span>Tahmini toplam</span>
+              <span id="cartTotal">₺0,00</span>
+          </div>
+          <a href="checkout.html" class="cart-checkout">Ödeme</a>
+          <a href="cart.html" class="cart-view">Sepeti Görüntüle</a>
+      </div>
+  </div>
+
+  <!-- JS Files -->
+  <script src="../js/data.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/cart.js"></script>
+  <script src="../js/shop.js"></script>
+</body>
+</html>

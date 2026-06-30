@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noelle — Ödeme</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+
+<body>
+
+  <header class="checkout-header">
+    <div class="checkout-header-container">
+        <a href="../index.html" class="checkout-logo">
+        <strong>Galata Yılbaşı Pazarı</strong> <span>ÖDEME</span>
+        </a>
+
+        <a href="products.html?category=all" class="continue-shopping">
+            Göz Atmaya Devam Et
+        </a>
+    </div>
+  </header>
+
+  <main class="checkout-page">
+
+    <section class="checkout-left">
+      <div class="checkout-error-box">
+        <i class="fa-regular fa-circle-xmark"></i>
+        <h1>Online ödeme kabul edemiyoruz</h1>
+        <p>Siparişinizle ilgili yardım için bizimle iletişime geçin.</p>
+      </div>
+    </section>
+
+    <aside class="checkout-summary">
+      <div class="checkout-summary-header">
+        <h2>Sipariş Özeti <span id="checkoutCount">(0 öğe)</span></h2>
+        <i class="fa-regular fa-pen-to-square"></i>
+      </div>
+
+      <div class="checkout-items" id="checkoutItems">
+        <!-- ürünler JS ile gelecek -->
+      </div>
+
+      <div class="checkout-promo">
+        <i class="fa-solid fa-tag"></i>
+        <span>Bir promosyon kodu girin</span>
+      </div>
+
+      <div class="checkout-totals">
+        <div class="checkout-total-row">
+          <span>Ara Toplam</span>
+          <span id="checkoutSubtotal">₺0,00</span>
+        </div>
+
+        <div class="checkout-total-row">
+          <span>Kargo</span>
+          <span>--</span>
+        </div>
+
+        <div class="checkout-total-row checkout-final-total">
+          <span>Toplam</span>
+          <span id="checkoutTotal">₺0,00</span>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="checkout-footer">
+    <p>
+      <i class="fa-solid fa-lock"></i>
+      Güvenli Ödeme
+    </p>
+  </footer>
+
+<!-- ================= CHAT WIDGET ================= -->
+  <div class="chat-widget">
+
+    <!-- Chat Box -->
+    <div class="chat-box" id="chatBox">
+
+      <!-- Chat Header -->
+      <div class="chat-box-header">
+        <div class="chat-box-header-left">
+          <h3 class="chat-title">Sohbet Edelim!</h3>
+
+          <div class="chat-status-row">
+            <span class="chat-status"></span>
+            <p class="chat-subtitle">En kısa sürede cevap vereceğiz</p>
+          </div>
+        </div>
+
+        <button class="chat-close-btn" id="chatClose" aria-label="Sohbeti kapat">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Chat Body -->
+      <div class="chat-box-body"></div>
+
+      <!-- Chat Input -->
+      <div class="chat-box-input">
+        <input type="text" placeholder="Mesajınızı yazın..." />
+
+        <div class="chat-input-icons">
+          <i class="fa-regular fa-face-smile"></i>
+          <i class="fa-solid fa-paperclip"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chat Button -->
+    <button class="chat-btn" id="chatBtn">
+      <i class="fa-solid fa-comment"></i>
+      Sohbet!
+    </button>
+  </div>
+
+  <!-- JS Files -->
+  <script src="../js/data.js"></script>
+  <script src="../js/utils.js"></script>
+  <script src="../js/app.js"></script>
+  <script src="../js/checkout.js"></script>
+</body>
+</html>
