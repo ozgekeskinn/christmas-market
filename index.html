@@ -1,410 +1,441 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="tr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Online Noel Pazarı | Ana Sayfa</title>
+    <title>Online Noel Pazarı | Ana Sayfa</title>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
-    rel="stylesheet"
-  />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- CSS Files -->
-  <link rel="stylesheet" href="css/variables.css" />
-  <link rel="stylesheet" href="css/style.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-</head>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
 
-<body>
+  <body>
+    <header class="site-header">
+      <div class="container header-container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+          <div class="logo-icon">✦</div>
 
-  <!-- ================= HEADER ================= -->
-  <header class="site-header">
-    <div class="container header-container">
-      <!-- Logo -->
-      <a href="index.html" class="logo">
-        <div class="logo-icon">
-          ✦
-        </div>
+          <div class="logo-text">
+            <span>Galata</span>
+            <span>Yılbaşı Pazarı</span>
+          </div>
+        </a>
 
-        <div class="logo-text">
-          <span>Galata</span>
-          <span>Yılbaşı Pazarı</span>
-        </div>
-      </a>
-
-      <!-- Navbar -->
-      <nav class="navbar" id="navbar">
-        <ul class="nav-list">
-          <li>
+        <!-- Navbar -->
+        <nav class="navbar" id="navbar">
+          <ul class="nav-list">
             <li class="nav-item dropdown">
               <a href="#" class="nav-link dropdown-toggle">
                 Online Alışveriş
               </a>
               <ul class="dropdown-menu">
                 <li>
-                  <a href="pages/products.html?category=christmas-decorations">Yılbaşı Süsleri</a>
+                  <a href="pages/products.html?category=christmas-decorations"
+                    >Yılbaşı Süsleri</a
+                  >
                 </li>
                 <li>
-                  <a href="pages/products.html?category=handcraft">El Sanatları</a>
+                  <a href="pages/products.html?category=handcraft"
+                    >El Sanatları</a
+                  >
                 </li>
                 <li>
-                  <a href="pages/products.html?category=clothing-and-accessories">Giysi ve Aksesuar</a>
+                  <a
+                    href="pages/products.html?category=clothing-and-accessories"
+                    >Giysi ve Aksesuar</a
+                  >
                 </li>
                 <li>
                   <a href="pages/products.html?category=toys">Oyuncaklar</a>
                 </li>
               </ul>
             </li>
-          </li>
-          <li>
-            <a href="pages/faq.html" class="nav-link">SSS</a>
-          </li>
-          <li>
-            <a href="pages/contact.html" class="nav-link">Bize Ulaşın</a>
-          </li>
-        </ul>
-      </nav>
 
-      <!-- Right Actions -->
-      <div class="header-actions">
+            <li>
+              <a href="pages/faq.html" class="nav-link">SSS</a>
+            </li>
+            <li>
+              <a href="pages/contact.html" class="nav-link">Bize Ulaşın</a>
+            </li>
+          </ul>
+        </nav>
 
-        <a href="#" aria-label="Giriş yap">
-          <span class="login-icon"><i class="fa-solid fa-user"></i></span>
-          <span>Giriş</span>
-        </a>
+        <!-- Right Actions -->
+        <div class="header-actions">
+          <a href="#" aria-label="Giriş yap">
+            <span class="login-icon"><i class="fa-solid fa-user"></i></span>
+            <span>Giriş</span>
+          </a>
 
-        <a href="#" class="cart-link" id="cartOpen" aria-label="Sepet">
-          <span class="cart-icon"><i class="fa-solid fa-cart-shopping"></i></span>
-          <span class="cart-count" id="navbarCartCount">0</span>
-        </a>
+          <a href="#" class="cart-link" id="cartOpen" aria-label="Sepet">
+            <span class="cart-icon"
+              ><i class="fa-solid fa-cart-shopping"></i
+            ></span>
+            <span class="cart-count" id="navbarCartCount">0</span>
+          </a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç veya kapat">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- ================= HERO SECTION ================= -->
-  <main>
-    <section class="hero-section">
-
-      <video class="hero-video" autoplay muted loop playsinline>
-        <source src="assets/videos/hero-video.mp4" type="video/mp4">
-      </video>
-      <!-- karartma katmanı -->
-      <div class="hero-overlay"></div>
-
-      <div class="hero-content">
-        <h1 class="hero-title">Sanal Yılbaşı Pazarına<br>Hoş Geldiniz</h1>
-        <p class="hero-date">15 Kasım - 31 Aralık</p>
-
-        <button class="hero-content-btn"><a href="pages/products.html?category=all" class="hero-btn">Alışverişe Başla</a></button>
-      </div>
-
-    </section>
-
-    <!-- ================= CATEGORY SECTION ================= -->
-    <section class="categories-section section-padding">
-      <div class="container">
-
-        <div class="section-header">
-          <h1 class="section-title">Ürün Kategorileri</hu>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Menüyü aç veya kapat"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
         </div>
-
-        <div class="category-grid">
-
-          <article class="category-card">
-            <a href="pages/products.html?category=christmas-decorations" class="category-image-link">
-              <img
-                src="assets/images/hero/category-ornaments.jpg"
-                alt="Yılbaşı süsleri"
-                class="category-image"
-              />
-            </a>
-
-            <div class="category-content">
-              <h3 class="category-title">Yılbaşı Süsleri</h3>
-              <a href="pages/products.html?category=christmas-decorations" class="category-link">
-                Koleksiyon Ürünleri
-              </a>
-            </div>
-          </article>
-
-          <article class="category-card">
-            <a href="pages/products.html?category=handcraft" class="category-image-link">
-              <img
-                src="assets/images/hero/category-handcrafts.jpg"
-                alt="El sanatları ürünleri"
-                class="category-image"
-              />
-            </a>
-
-            <div class="category-content">
-              <h3 class="category-title">El Sanatları</h3>
-              <a href="pages/products.html?category=handcraft" class="category-link">
-                Koleksiyon Ürünleri
-              </a>
-            </div>
-          </article>
-
-          <article class="category-card">
-            <a href="pages/products.html?category=clothing-and-accessoriespages/" class="category-image-link">
-              <img
-                src="assets/images/hero/category-clothing.jpg"
-                alt="Giysi ve aksesuar ürünleri"
-                class="category-image"
-              />
-            </a>
-
-            <div class="category-content">
-              <h3 class="category-title">Giysi ve Aksesuar</h3>
-              <a href="pages/products.html?category=clothing-and-accessories" class="category-link">
-                Koleksiyon Ürünleri
-              </a>
-            </div>
-          </article>
-
-          <article class="category-card">
-            <a href="pages/products.html?category=toys" class="category-image-link">
-              <img
-                src="assets/images/hero/category-toys.jpg"
-                alt="Oyuncak ürünleri"
-                class="category-image"
-              />
-            </a>
-
-            <div class="category-content">
-              <h3 class="category-title">Oyuncaklar</h3>
-              <a href="pages/products.html?category=toys" class="category-link">
-                Koleksiyon Ürünleri
-              </a>
-            </div>
-          </article>
-
-        </div>
-
       </div>
-    </section>
+    </header>
 
-    <!-- ================= SELLER CTA SECTION ================= -->
-    <section class="seller-cta-section">
-      <div class="container seller-cta-container">
+    <main>
+      <section class="hero-section">
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="assets/videos/hero-video.mp4" type="video/mp4" />
+        </video>
+        <!-- karartma katmanı -->
+        <div class="hero-overlay"></div>
 
-        <h2 class="seller-cta-title">
-          Satıcılardan Biri Olun
-        </h2>
-
-        <p class="seller-cta-text">
-          Galata Yılbaşı Pazarı’nda kendi el emeği ürünlerinizi sergileyerek daha fazla kişiye ulaşabilirsiniz. Tasarımlarınızı, hediyeliklerinizi ve özel koleksiyonlarınızı bu sıcak pazar atmosferinde tanıtmak için bizimle iletişime geçin.
-        </p>
-
-        <button class="seller-cta-btn"><a href="pages/contact.html">Daha Fazla</a></button>
-      </div>
-    </section>
-
-    <!-- ================= MARKET INFO SECTION ================= -->
-    <section class="market-info-section">
-      <div class="container market-info-container">
-
-        <div class="market-info-image-box">
-          <img
-            src="assets/images/hero/market-info.avif"
-            alt="Yılbaşı pazarı paket hazırlığı"
-            class="market-info-image"
-          />
+        <div class="hero-content">
+          <h1 class="hero-title">Sanal Yılbaşı Pazarına<br />Hoş Geldiniz</h1>
+          <p class="hero-date">15 Kasım - 31 Aralık</p>
+          <a href="pages/products.html?category=all" class="hero-content-btn"
+            >Alışverişe Başla</a
+          >
         </div>
+      </section>
 
-        <div class="market-info-content">
-          <h2 class="market-info-title">
-            Geleneksel Pazarı<br>
-            Doğrudan Kapınıza<br>
-            Getiriyoruz
-          </h2>
+      <section class="categories-section section-padding">
+        <div class="container">
+          <div class="section-header">
+            <h1 class="section-title">Ürün Kategorileri</h1>
+          </div>
 
-          <p class="market-info-text">
-            Galata Yılbaşı Pazarı, geleneksel pazar sıcaklığını dijital ortamda yaşatmak için hazırlandı. El emeği ürünleri, özel tasarımları ve yılbaşı ruhunu taşıyan koleksiyonları tek bir yerde keşfedebilir; sevdikleriniz için anlamlı hediyeler seçebilirsiniz.
+          <div class="category-grid">
+            <article class="category-card">
+              <a
+                href="pages/products.html?category=christmas-decorations"
+                class="category-image-link"
+              >
+                <img
+                  src="assets/images/hero/category-ornaments.jpg"
+                  alt="Yılbaşı süsleri"
+                  class="category-image"
+                />
+              </a>
+
+              <div class="category-content">
+                <h3 class="category-title">Yılbaşı Süsleri</h3>
+                <a
+                  href="pages/products.html?category=christmas-decorations"
+                  class="category-link"
+                >
+                  Koleksiyon Ürünleri
+                </a>
+              </div>
+            </article>
+
+            <article class="category-card">
+              <a
+                href="pages/products.html?category=handcraft"
+                class="category-image-link"
+              >
+                <img
+                  src="assets/images/hero/category-handcrafts.jpg"
+                  alt="El sanatları ürünleri"
+                  class="category-image"
+                />
+              </a>
+
+              <div class="category-content">
+                <h3 class="category-title">El Sanatları</h3>
+                <a
+                  href="pages/products.html?category=handcraft"
+                  class="category-link"
+                >
+                  Koleksiyon Ürünleri
+                </a>
+              </div>
+            </article>
+
+            <article class="category-card">
+              <a
+                href="pages/products.html?category=clothing-and-accessories"
+                class="category-image-link"
+              >
+                <img
+                  src="assets/images/hero/category-clothing.jpg"
+                  alt="Giysi ve aksesuar ürünleri"
+                  class="category-image"
+                />
+              </a>
+
+              <div class="category-content">
+                <h3 class="category-title">Giysi ve Aksesuar</h3>
+                <a
+                  href="pages/products.html?category=clothing-and-accessories"
+                  class="category-link"
+                >
+                  Koleksiyon Ürünleri
+                </a>
+              </div>
+            </article>
+
+            <article class="category-card">
+              <a
+                href="pages/products.html?category=toys"
+                class="category-image-link"
+              >
+                <img
+                  src="assets/images/hero/category-toys.jpg"
+                  alt="Oyuncak ürünleri"
+                  class="category-image"
+                />
+              </a>
+
+              <div class="category-content">
+                <h3 class="category-title">Oyuncaklar</h3>
+                <a
+                  href="pages/products.html?category=toys"
+                  class="category-link"
+                >
+                  Koleksiyon Ürünleri
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seller-cta-section">
+        <div class="container seller-cta-container">
+          <h2 class="seller-cta-title">Satıcılardan Biri Olun</h2>
+
+          <p class="seller-cta-text">
+            Galata Yılbaşı Pazarı’nda kendi el emeği ürünlerinizi sergileyerek
+            daha fazla kişiye ulaşabilirsiniz. Tasarımlarınızı,
+            hediyeliklerinizi ve özel koleksiyonlarınızı bu sıcak pazar
+            atmosferinde tanıtmak için bizimle iletişime geçin.
           </p>
+
+          <a href="pages/contact.html" class="seller-cta-btn"> Daha Fazla </a>
+        </div>
+      </section>
+
+      <section class="market-info-section">
+        <div class="container market-info-container">
+          <div class="market-info-image-box">
+            <img
+              src="assets/images/hero/market-info.avif"
+              alt="Yılbaşı pazarı paket hazırlığı"
+              class="market-info-image"
+            />
+          </div>
+
+          <div class="market-info-content">
+            <h2 class="market-info-title">
+              Geleneksel Pazarı<br />
+              Doğrudan Kapınıza<br />
+              Getiriyoruz
+            </h2>
+
+            <p class="market-info-text">
+              Galata Yılbaşı Pazarı, geleneksel pazar sıcaklığını dijital
+              ortamda yaşatmak için hazırlandı. El emeği ürünleri, özel
+              tasarımları ve yılbaşı ruhunu taşıyan koleksiyonları tek bir yerde
+              keşfedebilir; sevdikleriniz için anlamlı hediyeler seçebilirsiniz.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-container">
+        <div class="footer-logo-area">
+          <a href="index.html" class="footer-logo">
+            <span class="footer-logo-icon">✦</span>
+
+            <span class="footer-logo-text">
+              <span>Galata</span>
+              <span>Yılbaşı Pazarı</span>
+            </span>
+          </a>
         </div>
 
-      </div>
-    </section>
-  </main>
+        <hr class="footer-divider" />
 
-  <!-- ================= FOOTER ================= -->
-  <footer class="site-footer">
-    <div class="container footer-container">
+        <!-- Footer Columns -->
+        <div class="footer-grid">
+          <div class="footer-column">
+            <h3 class="footer-title">İletişim</h3>
 
-      <!-- Footer Logo -->
-      <div class="footer-logo-area">
-        <a href="index.html" class="footer-logo">
-          <span class="footer-logo-icon">✦</span>
+            <ul class="footer-list">
+              <li>Adres: Büyükdere Cad. No:263</li>
+              <li>Sarıyer, İstanbul 34398</li>
+              <li>Telefon: +90 212 234 56 78</li>
+              <li>E-posta: bilgi@sitem.com</li>
+            </ul>
+          </div>
 
-          <span class="footer-logo-text">
-            <span>Galata</span>
-            <span>Yılbaşı Pazarı</span>
-          </span>
-        </a>
-      </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Alışveriş</h3>
 
-      <hr class="footer-divider" />
+            <ul class="footer-list">
+              <li>
+                <a href="pages/products.html?category=all">Tüm Ürünler</a>
+              </li>
+              <li>
+                <a href="pages/products.html?category=christmas-decorations"
+                  >Yılbaşı Süsleri</a
+                >
+              </li>
+              <li>
+                <a href="pages/products.html?category=handcraft"
+                  >El Sanatları</a
+                >
+              </li>
+              <li>
+                <a href="pages/products.html?category=clothing-and-accessories"
+                  >Giysi ve Aksesuar</a
+                >
+              </li>
+              <li><a href="pages/products.html">Çocuk Ürünleri</a></li>
+            </ul>
+          </div>
 
-      <!-- Footer Columns -->
-      <div class="footer-grid">
+          <div class="footer-column">
+            <h3 class="footer-title">Politika</h3>
 
-        <div class="footer-column">
-          <h3 class="footer-title">İletişim</h3>
+            <ul class="footer-list">
+              <li><a href="#">Gönderim ve İadeler</a></li>
+              <li><a href="#">Mağaza Politikası</a></li>
+              <li><a href="#">Ödeme Yöntemleri</a></li>
+              <li><a href="#">Çerez Politikası</a></li>
+              <li><a href="./pages/faq.html">SSS</a></li>
+            </ul>
+          </div>
 
-          <ul class="footer-list">
-            <li>Adres: Büyükdere Cad. No:263</li>
-            <li>Sarıyer, İstanbul 34398</li>
-            <li>Telefon: +90 212 234 56 78</li>
-            <li>E-posta: bilgi@sitem.com</li>
-          </ul>
-        </div>
+          <div class="footer-column">
+            <h3 class="footer-title">Sosyal Medya</h3>
 
-        <div class="footer-column">
-          <h3 class="footer-title">Alışveriş</h3>
-
-          <ul class="footer-list">
-            <li><a href="pages/products.html?category=all">Tüm Ürünler</a></li>
-            <li><a href="pages/products.html?category=christmas-decorations">Yılbaşı Süsleri</a></li>
-            <li><a href="pages/products.html?category=handcraft">El Sanatları</a></li>
-            <li><a href="pages/products.html?category=clothing-and-accessories">Giysi ve Aksesuar</a></li>
-            <li><a href="pages/products.html">Çocuk Ürünleri</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3 class="footer-title">Politika</h3>
-
-          <ul class="footer-list">
-            <li><a href="#">Gönderim ve İadeler</a></li>
-            <li><a href="#">Mağaza Politikası</a></li>
-            <li><a href="#">Ödeme Yöntemleri</a></li>
-            <li><a href="#">Çerez Politikası</a></li>
-            <li><a href="./pages/faq.html">SSS</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-column">
-          <h3 class="footer-title">Sosyal Medya</h3>
-
-          <ul class="footer-list">
-            <li><a href="#">Facebook</a></li>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">Twitter</a></li>
-            <li><a href="#">Pinterest</a></li>
-          </ul>
-        </div>
-
-      </div>
-
-      <hr class="footer-divider" />
-
-      <!-- Footer Bottom -->
-      <div class="footer-bottom">
-        <p>
-          © 2026, Galata Yılbaşı Pazarı. Tüm hakları saklıdır.
-        </p>
-      </div>
-
-    </div>
-  </footer>
-
-  <!-- ================= CHAT WIDGET ================= -->
-  <div class="chat-widget">
-
-    <!-- Chat Box -->
-    <div class="chat-box" id="chatBox">
-
-      <!-- Chat Header -->
-      <div class="chat-box-header">
-        <div class="chat-box-header-left">
-          <h3 class="chat-title">Sohbet Edelim!</h3>
-
-          <div class="chat-status-row">
-            <span class="chat-status"></span>
-            <p class="chat-subtitle">En kısa sürede cevap vereceğiz</p>
+            <ul class="footer-list">
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">Pinterest</a></li>
+            </ul>
           </div>
         </div>
 
-        <button class="chat-close-btn" id="chatClose" aria-label="Sohbeti kapat">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
-      </div>
+        <hr class="footer-divider" />
 
-      <!-- Chat Body -->
-      <div class="chat-box-body"></div>
-
-      <!-- Chat Input -->
-      <div class="chat-box-input">
-        <input type="text" placeholder="Mesajınızı yazın..." />
-
-        <div class="chat-input-icons">
-          <i class="fa-regular fa-face-smile"></i>
-          <i class="fa-solid fa-paperclip"></i>
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+          <p>© 2026, Galata Yılbaşı Pazarı. Tüm hakları saklıdır.</p>
         </div>
       </div>
+    </footer>
+
+    <div class="chat-widget">
+      <!-- Chat Box -->
+      <div class="chat-box" id="chatBox">
+        <!-- Chat Header -->
+        <div class="chat-box-header">
+          <div class="chat-box-header-left">
+            <h3 class="chat-title">Sohbet Edelim!</h3>
+
+            <div class="chat-status-row">
+              <span class="chat-status"></span>
+              <p class="chat-subtitle">En kısa sürede cevap vereceğiz</p>
+            </div>
+          </div>
+
+          <button
+            class="chat-close-btn"
+            id="chatClose"
+            aria-label="Sohbeti kapat"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Chat Body -->
+        <div class="chat-box-body"></div>
+
+        <!-- Chat Input -->
+        <div class="chat-box-input">
+          <input type="text" placeholder="Mesajınızı yazın..." />
+
+          <div class="chat-input-icons">
+            <i class="fa-regular fa-face-smile"></i>
+            <i class="fa-solid fa-paperclip"></i>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chat Button -->
+      <button class="chat-btn" id="chatBtn">
+        <i class="fa-solid fa-comment"></i>
+        Sohbet!
+      </button>
     </div>
 
-    <!-- Chat Button -->
-    <button class="chat-btn" id="chatBtn">
-      <i class="fa-solid fa-comment"></i>
-      Sohbet!
-    </button>
-  </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
 
-  <!-- Sepet Overlay (karartma) -->
-  <div class="cart-overlay" id="cartOverlay"></div>
-
-  <!-- Sepet Paneli -->
-  <div class="cart-panel" id="cartPanel">
+    <div class="cart-panel" id="cartPanel">
       <div class="cart-header">
-          <h2>Sepet 
-            <span class="cart-count" id="cartCount">(0 öğe)</span>
-          </h2>
-          <i class="fa-solid fa-x" id="cartClose"></i>
+        <h2>
+          Sepet
+          <span class="cart-count" id="cartCount">(0 öğe)</span>
+        </h2>
+        <i class="fa-solid fa-x" id="cartClose"></i>
       </div>
 
       <div class="cart-items" id="cartItems">
-          <!-- ürünler JS ile buraya gelecek -->
+        <!-- ürünler JS ile buraya gelecek -->
       </div>
 
       <div class="cart-footer">
-        <hr>
-          <div class="cart-promo">
-              <i class="fa-solid fa-tag"></i>
-              <span class="cart-promo-code">Bir promosyon kodu girin</span>
+        <hr />
+        <div class="cart-promo">
+          <i class="fa-solid fa-tag"></i>
+          <span class="cart-promo-code">Bir promosyon kodu girin</span>
 
-              <div class="cart-promo-input hidden">
-                <input type="text" placeholder="Örn: İNDİRİM50">
-                <button>Uygula</button>
-              </div>
+          <div class="cart-promo-input hidden">
+            <input type="text" placeholder="Örn: İNDİRİM50" />
+            <button>Uygula</button>
           </div>
-          <hr>
-          <div class="cart-total">
-              <span>Tahmini toplam</span>
-              <span id="cartTotal">₺0,00</span>
-          </div>
-          <a href="pages/checkout.html" class="cart-checkout">Ödeme</a>
-          <a href="pages/cart.html" class="cart-view">Sepeti Görüntüle</a>
+        </div>
+        <hr />
+        <div class="cart-total">
+          <span>Tahmini toplam</span>
+          <span id="cartTotal">₺0,00</span>
+        </div>
+        <a href="pages/checkout.html" class="cart-checkout">Ödeme</a>
+        <a href="pages/cart.html" class="cart-view">Sepeti Görüntüle</a>
       </div>
-  </div>
+    </div>
 
-  <!-- JS Files -->
-  <script src="js/data.js"></script>
-  <script src="js/utils.js"></script>
-  <script src="js/app.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/shop.js"></script>
-</body>
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/shop.js"></script>
+  </body>
 </html>
